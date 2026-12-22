@@ -4,6 +4,8 @@ Manage browser profiles by project, choose a device and browser, and check which
 
 [Open dashboard](https://multiprofile.silentbot.online/dashboard) · [Download Windows or Android](https://multiprofile.silentbot.online/downloads) · [Get support](https://multiprofile.silentbot.online/contact)
 
+[Profiles and settings](https://github.com/Silentbot-online/Silent-MultiProfile/wiki/Profiles-and-settings) · [Installation and devices](https://github.com/Silentbot-online/Silent-MultiProfile/wiki/Installation-and-devices) · [Roadmap](https://github.com/Silentbot-online/Silent-MultiProfile/wiki/Roadmap)
+
 ## Create your first profile
 
 1. [Create an account](https://multiprofile.silentbot.online/register), verify your email and [sign in](https://multiprofile.silentbot.online/login). If your code expired, [request another](https://multiprofile.silentbot.online/resend).
